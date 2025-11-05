@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GA4 테스트 페이지</title>
+
+    <!-- ✅ 여기에 본인 GA4 ID 삽입 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-sung207486');
+    </script>
+  </head>
+  <body>
+    <h1>GA4 Test Page</h1>
+    <p>이 페이지는 GA4 이벤트 테스트용입니다.</p>
+
+    <button onclick="gtag('event', 'test_click')">
+      클릭 이벤트 보내기
+    </button>
+  </body>
+</html>
